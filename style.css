@@ -1,0 +1,65 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+body{
+    background: linear-gradient(45deg, #c6cdeb, #d5b8f1); 
+    font-family: "Poppins", sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    font-size: 3rem;
+    font-family: "Oswald", sans-serif;
+    font-optical-sizing: auto;
+    text-align: center;
+    padding-top: 100px;
+}
+
+p{
+    font-size: 1.2rem;
+    text-align: center;
+    margin-bottom: .5rem;
+}
+
+.buttons{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button{
+    border: none;
+    font-size: 3rem;
+    margin: 0 0.5rem;
+    padding: 0.5rem;
+    background-color: aqua;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.3s ease-in-out;
+}
+
+button:hover{
+    opacity: 0.7;
+}
+
+#rock{
+    background-color: #ff0000;
+}
+
+#paper{
+    background-color: blue;
+}
+
+#scissors{
+    background-color: greenyellow;
+}
+
+
+#user-score {
+    color: cyan;
+}
+
+#computer-score{
+    color: gold;
+}
